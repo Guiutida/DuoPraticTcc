@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiro passo | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="auth-page onboarding-page">
+    <main class="auth-center">
+        <section class="auth-box onboarding-box">
+            <div class="auth-brand">
+                <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+                <div>
+                    <div class="logo-text">Duo<span>Pratic</span></div>
+                    <div class="slogan">Educacao interativa em novo ritmo</div>
+                </div>
+            </div>
+
+            <h1>Monte seu primeiro passo</h1>
+            <p class="auth-subtitle" id="onboardingSubtitle">Responda rapidinho como você quer estudar e já entramos na sua melhor trilha.</p>
+
+            <form id="onboardingForm" class="auth-form">
+                <label for="onboardingGoal">Qual e seu objetivo agora?</label>
+                <select id="onboardingGoal" name="objetivo_estudo" required>
+                    <option value="">Selecione um objetivo</option>
+                    <option value="melhorar notas">Melhorar notas</option>
+                    <option value="ganhar ritmo">Ganhar ritmo de estudo</option>
+                    <option value="revisar conteúdos">Revisar conteúdos</option>
+                    <option value="preparar prova">Se preparar para prova</option>
+                </select>
+
+                <label for="onboardingDiscipline">Qual disciplina merece foco primeiro?</label>
+                <select id="onboardingDiscipline" name="disciplina_foco" required>
+                    <option value="">Selecione uma disciplina</option>
+                    <option value="Matemática">Matemática</option>
+                    <option value="Português">Português</option>
+                    <option value="História">História</option>
+                    <option value="Ciências">Ciências</option>
+                </select>
+
+                <label for="onboardingRhythm">Qual ritmo combina com você?</label>
+                <select id="onboardingRhythm" name="ritmo_estudo" required>
+                    <option value="">Selecione um ritmo</option>
+                    <option value="leve">Leve - alguns minutos por dia</option>
+                    <option value="constante">Constante - blocos curtos na semana</option>
+                    <option value="intenso">Intenso - foco forte e mais desafios</option>
+                </select>
+
+                <label for="onboardingClassCode">Codigo da turma (opcional)</label>
+                <input id="onboardingClassCode" name="codigo_turma" type="text" maxlength="12" placeholder="Ex: AB12CD">
+
+                <button type="submit" class="auth-submit">Entrar na plataforma</button>
+            </form>
+
+            <p class="form-message" id="onboardingMessage"></p>
+            <p class="auth-switch">Essa etapa deixa suas recomendacoes, trilhas e comunidade mais alinhadas com você.</p>
+        </section>
+    </main>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+

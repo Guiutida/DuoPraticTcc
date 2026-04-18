@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trilha da disciplina | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20260417f">
+</head>
+<body class="dashboard-body" data-page-role="aluno">
+    <header class="dashboard-header">
+        <div class="brand">
+            <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+            <div>
+                <p class="brand-name">DuoPratic</p>
+                <p class="brand-subtitle">Trilha completa da disciplina</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="../index.html">Inicio</a>
+            <a href="aluno.html">Painel</a>
+            <a href="perfil.html" id="dashboardProfileLink">Perfil</a>
+            <button id="logoutButton" class="logout-button" type="button">Sair</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="discipline-page-toolbar">
+            <a class="discipline-back-action" href="aluno.html#disciplinas">&#8592; Voltar para outras disciplinas</a>
+        </div>
+
+        <section class="discipline-page-hero discipline-page-hero-compact card">
+            <div class="discipline-page-copy">
+                <span class="discipline-page-icon" id="disciplinePageIcon">&#128218;</span>
+                <div>
+                    <p class="discipline-page-eyebrow">Sua trilha organizada</p>
+                    <h1 id="disciplinePageName">Carregando disciplina</h1>
+                    <p id="disciplinePageDescription">Estamos preparando os modulos, aulas e praticas desta disciplina.</p>
+                </div>
+            </div>
+            <div class="discipline-page-progress-card">
+                <span>Progresso da disciplina</span>
+                <strong id="disciplinePageProgress">0%</strong>
+                <div class="progress-bar is-discipline-hero">
+                    <div class="progress-fill" id="disciplinePageProgressFill" style="width: 0%;"></div>
+                </div>
+                <small id="disciplinePageCompletedCount">0/0</small>
+            </div>
+        </section>
+
+        <section class="discipline-flow card">
+            <div class="discipline-flow-header">
+                <div>
+                    <p class="eyebrow">Passo a passo</p>
+                    <h2>Siga sua trilha por modulos, com aulas e atividades em ordem.</h2>
+                    <p>Entre em cada aula para assistir video, revisar formulas e resolver exercicios no mesmo fluxo.</p>
+                </div>
+                <a class="auth-submit" id="disciplinePagePrimaryAction" href="exercicio.html">Continuar trilha</a>
+            </div>
+
+            <div class="discipline-steps" id="disciplinePageSteps">
+                <p class="empty-state">Carregando os passos da trilha...</p>
+            </div>
+
+            <p class="form-message" id="disciplinePageMessage"></p>
+        </section>
+    </main>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+

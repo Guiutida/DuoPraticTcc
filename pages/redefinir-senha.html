@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redefinir senha | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="auth-page">
+    <main class="auth-center">
+        <section class="auth-box">
+            <div class="auth-brand">
+                <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+                <div>
+                    <div class="logo-text">Duo<span>Pratic</span></div>
+                    <div class="slogan">Nova senha da sua conta</div>
+                </div>
+            </div>
+
+            <h1>Redefinir senha</h1>
+            <p class="auth-subtitle">Cole o token gerado na etapa anterior e crie a nova senha da conta.</p>
+
+            <form id="resetPasswordForm" class="auth-form">
+                <label for="resetPasswordToken">Token de recuperacao</label>
+                <input id="resetPasswordToken" name="tokenRecuperacao" type="text" placeholder="Cole o token aqui" required>
+
+                <label for="resetPasswordNew">Nova senha</label>
+                <input id="resetPasswordNew" name="novaSenha" type="password" placeholder="Mínimo de 8 caracteres" required>
+
+                <button type="submit" class="auth-submit">Redefinir senha</button>
+            </form>
+
+            <p class="form-message" id="resetPasswordMessage"></p>
+            <a class="back-home" href="login.html">Voltar ao login</a>
+        </section>
+    </main>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

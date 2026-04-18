@@ -1,0 +1,220 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratica guiada | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20260417f">
+</head>
+<body class="dashboard-body" data-page-role="aluno">
+    <header class="dashboard-header">
+        <div class="brand">
+            <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+            <div>
+                <p class="brand-name">DuoPratic</p>
+                <p class="brand-subtitle" id="dashboardProfile">Pratica guiada</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="../index.html">Inicio</a>
+            <a href="aluno.html" id="exerciseBackLink">Minha disciplina</a>
+            <a href="perfil.html" id="dashboardProfileLink">Perfil</a>
+            <button id="logoutButton" class="logout-button" type="button">Sair</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="exercise-layout exercise-layout-course">
+            <aside class="card exercise-course-sidebar">
+                <div class="exercise-course-topline">
+                    <p class="exercise-course-eyebrow">Trilha ativa</p>
+                    <h2 id="exerciseDiscipline">Preparando a pratica</h2>
+                    <p class="exercise-subtitle" id="exerciseLesson">Aula vinculada</p>
+                </div>
+
+                <div class="exercise-course-progress">
+                    <span id="exerciseTrackSummary">0 de 0 concluidas</span>
+                    <div class="progress-bar exercise-track-bar">
+                        <div class="progress-fill" id="exerciseTrackFill" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <div class="exercise-course-section">
+                    <p class="exercise-course-section-title">Aula atual</p>
+                    <p class="exercise-course-section-subtitle" id="exerciseCurrentLessonTitle">Sem aula selecionada</p>
+                </div>
+
+                <div class="exercise-course-section">
+                    <p class="exercise-course-section-title">Atividades</p>
+                    <p class="exercise-course-section-subtitle">Siga a ordem para concluir a trilha.</p>
+                </div>
+                <div class="exercise-track-steps exercise-track-steps-sidebar" id="exerciseTrackSteps"></div>
+
+                <article class="exercise-session-card">
+                    <div class="card-topline">
+                        <h3>Sessao de estudo</h3>
+                        <span id="exerciseSessionStatus">Foco ativo</span>
+                    </div>
+                    <div class="exercise-session-list">
+                        <div class="exercise-session-item">
+                            <span>Questao atual</span>
+                            <strong id="exerciseSessionCurrent">1 de 1</strong>
+                        </div>
+                        <div class="exercise-session-item">
+                            <span>Concluidas</span>
+                            <strong id="exerciseSessionCompleted">0 de 0</strong>
+                        </div>
+                        <div class="exercise-session-item">
+                            <span>Disciplina</span>
+                            <strong id="exerciseSessionDiscipline">-</strong>
+                        </div>
+                    </div>
+                    <a class="inline-action" id="exerciseSessionBackLink" href="aluno.html#exercicios">Voltar para pratica</a>
+                </article>
+            </aside>
+
+            <article class="card exercise-card exercise-course-content">
+                <div class="exercise-header">
+                    <div class="exercise-title">
+                        <span class="exercise-eyebrow">Pratica guiada</span>
+                        <p class="exercise-breadcrumb" id="exerciseBreadcrumb">Disciplina > Modulo > Aula</p>
+                        <h2>Conteudo da atividade</h2>
+                        <p class="exercise-subtitle">Resolva cada etapa da trilha e avance para a proxima atividade.</p>
+                    </div>
+                    <div class="exercise-header-actions">
+                        <span class="exercise-badge" id="exerciseDifficulty">Nivel</span>
+                        <a class="auth-submit is-hidden" id="exerciseTopNextButton" href="exercicio.html">Proxima atividade</a>
+                        <a class="secondary-inline-action" id="exerciseContentBackLink" href="aluno.html">Voltar para disciplinas</a>
+                    </div>
+                </div>
+
+                <section class="exercise-media-stage" id="exerciseMediaStage">
+                    <div class="card-topline">
+                        <h3>Aula da trilha</h3>
+                        <a class="logout-button is-hidden" id="exerciseMediaOpenLink" href="#" target="_blank" rel="noopener noreferrer">Abrir aula em nova guia</a>
+                    </div>
+                    <p class="exercise-media-note" id="exerciseMediaLabel">Conteudo de apoio para esta atividade</p>
+                    <div class="exercise-media-player is-hidden" id="exerciseMediaPlayer"></div>
+                    <article class="exercise-lesson-text is-hidden" id="exerciseLessonText"></article>
+                    <div class="exercise-media-empty" id="exerciseMediaEmpty">
+                        <p id="exerciseMediaDescription">Esta atividade ainda nao possui aula vinculada. Professor ou admin pode adicionar conteudo no painel.</p>
+                    </div>
+                </section>
+
+                <div class="exercise-statement" id="exerciseStatement">
+                    Aguarde enquanto buscamos o proximo exercicio.
+                </div>
+
+                <form id="exerciseForm" class="auth-form">
+                    <label for="exerciseAnswer">Sua resposta</label>
+                    <textarea id="exerciseAnswer" name="resposta" class="exercise-textarea" placeholder="Escreva sua resposta com clareza. Ex: 2,3" required></textarea>
+                    <div class="exercise-form-actions">
+                        <button type="button" class="logout-button" id="exerciseClearAnswer">Limpar resposta</button>
+                        <button type="submit" class="auth-submit">Enviar tentativa</button>
+                    </div>
+                </form>
+
+                <p class="form-message" id="exerciseMessage"></p>
+
+                <div class="exercise-feedback is-hidden" id="exerciseFeedback">
+                    <div class="card-topline">
+                        <h3>Retorno imediato</h3>
+                        <span id="exerciseFeedbackStatus">Pronto para corrigir</span>
+                    </div>
+                    <p id="exerciseFeedbackText"></p>
+                    <p class="exercise-feedback-next" id="exerciseFeedbackNextStep">Envie sua tentativa para receber orientacao imediata.</p>
+                    <div class="exercise-resolution is-hidden" id="exerciseResolution">
+                        <h4>Resolucao guiada</h4>
+                        <p id="exerciseResolutionText">Se voce errar, esta area mostra um caminho curto para revisar antes da proxima tentativa.</p>
+                    </div>
+                    <p class="exercise-progress-indicator" id="exerciseProgressIndicator">Questao 1 de 1</p>
+                    <div class="exercise-feedback-actions">
+                        <a class="logout-button is-hidden" id="previousExerciseButton" href="exercicio.html">Anterior</a>
+                        <a class="auth-submit is-hidden" id="nextExerciseButton" href="exercicio.html">Proxima</a>
+                    </div>
+                </div>
+
+                <details class="exercise-support-panel" id="exerciseSupportPanel">
+                    <summary>Dicas e apoio desta questao</summary>
+                    <div class="exercise-guidance-grid">
+                        <article class="exercise-hints-card">
+                            <div class="card-topline">
+                                <h3>Dicas progressivas</h3>
+                                <span id="exerciseHintStatus">Pronto para liberar dica 1</span>
+                            </div>
+                            <div class="exercise-hint-actions">
+                                <button class="logout-button exercise-hint-button" id="exerciseHintStep1" type="button">Dica 1</button>
+                                <button class="logout-button exercise-hint-button" id="exerciseHintStep2" type="button" disabled>Dica 2</button>
+                                <button class="logout-button exercise-hint-button" id="exerciseHintStep3" type="button" disabled>Dica 3</button>
+                            </div>
+                            <p id="exerciseHintText">Abra uma dica por vez para manter o desafio e evoluir seu raciocinio.</p>
+                        </article>
+
+                        <article class="exercise-goal-card">
+                            <div class="card-topline">
+                                <h3>Objetivo desta questao</h3>
+                                <span id="exerciseGoalChip">Foco atual</span>
+                            </div>
+                            <p id="exerciseGoalText">Resolver com clareza, registrar o raciocinio e validar a resposta com criterio.</p>
+                        </article>
+                    </div>
+
+                    <div class="exercise-support-strip">
+                        <div class="exercise-support-card">
+                            <strong>Antes de responder</strong>
+                            <p>Leia o enunciado com calma, destaque os dados importantes e pense na etapa que vem primeiro.</p>
+                        </div>
+                        <div class="exercise-support-card">
+                            <strong>Meta desta trilha</strong>
+                            <p id="exerciseSupportMeta">Continue uma questao por vez para consolidar a disciplina.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <article class="card assistant-card" id="assistantCard">
+                    <div class="assistant-header">
+                        <div class="assistant-avatar" aria-hidden="true">
+                            <img src="../assets/images/duopratic-logo.jpeg?v=20260410" alt="Assistente DuoPratic">
+                        </div>
+                        <div>
+                            <span class="assistant-eyebrow">Assistente</span>
+                            <h2>DuoPratic</h2>
+                            <p class="assistant-subtitle">Ajuda guiada para esta questao</p>
+                        </div>
+                    </div>
+                    <details class="assistant-collapsible">
+                        <summary>Precisa de ajuda? Abrir assistente</summary>
+                        <div class="assistant-chat">
+                            <div class="assistant-bubble assistant-bubble-intro" id="assistantIntro">
+                                Estamos preparando a melhor orientacao para esta questao.
+                            </div>
+                            <div class="assistant-bubble" id="assistantResponse">
+                                Selecione uma ajuda para receber orientacoes sobre a questao atual.
+                            </div>
+                        </div>
+                        <div class="assistant-actions">
+                            <button class="logout-button assistant-action" data-assistant-mode="hint" type="button">Pedir dica</button>
+                            <button class="logout-button assistant-action" data-assistant-mode="strategy" type="button">Ver estrategia</button>
+                            <button class="logout-button assistant-action" data-assistant-mode="explain" type="button">Explicacao guiada</button>
+                            <button class="logout-button assistant-action is-hidden" data-assistant-mode="modelAnswer" id="assistantModelAnswerButton" type="button">Resposta orientada</button>
+                        </div>
+                        <div class="assistant-suggestions" id="assistantSuggestions"></div>
+                    </details>
+                </article>
+            </article>
+        </section>
+    </main>
+
+    <button class="floating-assistant" id="exerciseAssistantToggle" type="button" aria-label="Abrir assistente do DuoPratic">
+        <img src="../assets/images/duopratic-logo.jpeg?v=20260410" alt="Assistente DuoPratic">
+    </button>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+

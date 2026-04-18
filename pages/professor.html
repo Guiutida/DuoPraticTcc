@@ -1,0 +1,331 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do professor | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20260416e">
+</head>
+<body class="dashboard-body" data-page-role="professor">
+    <header class="dashboard-header">
+        <div class="brand">
+            <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+            <div>
+                <p class="brand-name">DuoPratic</p>
+                <p class="brand-subtitle" id="dashboardProfile">Espaco do professor</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="../index.html">Inicio</a>
+            <a href="perfil.html" id="dashboardProfileLink">Perfil</a>
+            <button id="logoutButton" class="logout-button" type="button">Sair</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="dashboard-hero card dashboard-hero-compact">
+            <div>
+                <span class="eyebrow" id="dashboardWelcome">Acompanhamento da turma</span>
+                <h1 id="dashboardHeroTitle">Sua turma esta pronta para ser acompanhada com mais clareza.</h1>
+                <p id="dashboardHeroDescription">Analise desempenho, dificuldades e oportunidades de reforco para orientar melhor seus alunos, <strong id="dashboardUserName">sua turma</strong>.</p>
+            </div>
+            <div class="hero-streak">
+                <strong id="dashboardHeroMetricValue">0</strong>
+                <span id="dashboardHeroMetricLabel">alunos ativos</span>
+            </div>
+        </section>
+
+        <section class="dashboard-grid teacher-dashboard-grid">
+            <article class="card wide-card teacher-workspace-card workspace-card" data-tab-scope>
+                <div class="teacher-workspace-header workspace-header">
+                    <div class="teacher-workspace-copy workspace-copy">
+                        <p class="eyebrow">Painel do professor</p>
+                        <h2>Acompanhe a turma por foco, sem uma página longa demais.</h2>
+                        <p>Resumo, radar dos alunos e acesso rapido as turmas ficam separados para você consultar so o que precisa em cada momento.</p>
+                    </div>
+                    <div class="class-tabs teacher-workspace-tabs workspace-tabs">
+                        <button class="class-tab is-active" type="button" data-tab-target="teacher-overview">Resumo</button>
+                        <button class="class-tab" type="button" data-tab-target="teacher-radar">Radar</button>
+                        <button class="class-tab" type="button" data-tab-target="teacher-classes">Turmas</button>
+                        <button class="class-tab" type="button" data-tab-target="teacher-content">Conteudo</button>
+                    </div>
+                </div>
+
+                <div class="class-panel is-active" data-tab-panel="teacher-overview">
+                    <div class="teacher-panel-grid panel-grid">
+                        <article class="teacher-panel-card panel-card">
+                            <div class="card-topline">
+                                <h2>Pulso da turma</h2>
+                                <span>Resumo atualizado das suas turmas</span>
+                            </div>
+                            <div class="stats-row">
+                                <div class="stat-block">
+                                    <strong id="teacherStudentsCount">0</strong>
+                                    <span>alunos ativos</span>
+                                </div>
+                                <div class="stat-block">
+                                    <strong id="teacherAttemptsCount">0</strong>
+                                    <span>tentativas registradas</span>
+                                </div>
+                                <div class="stat-block">
+                                    <strong id="teacherAverageGrade">0%</strong>
+                                    <span>média geral</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="teacher-panel-card panel-card">
+                            <div class="card-topline">
+                                <h2>Alertas inteligentes</h2>
+                                <span>Gerado pela IA</span>
+                            </div>
+                            <ul class="feature-list compact-list">
+                                <li id="teacherAlertOne">Estamos preparando o principal ponto de atencao da turma.</li>
+                                <li id="teacherAlertTwo">Os próximos indicadores aparecem assim que os dados forem carregados.</li>
+                                <li id="teacherAlertThree">Use este bloco para decidir revisoes e reforcos com mais clareza.</li>
+                            </ul>
+                        </article>
+
+                        <article class="teacher-panel-card panel-card is-wide">
+                            <div class="card-topline">
+                                <h2>Mapa de desempenho</h2>
+                                <span>Desempenho por acompanhamento</span>
+                            </div>
+                            <div class="teacher-grid">
+                                <div class="teacher-box">
+                                    <strong id="teacherGridStudents">0</strong>
+                                    <span>alunos ativos</span>
+                                </div>
+                                <div class="teacher-box">
+                                    <strong id="teacherGridAverage">0%</strong>
+                                    <span>média geral da turma</span>
+                                </div>
+                                <div class="teacher-box">
+                                    <strong id="teacherGridDiscipline">Sem dados</strong>
+                                    <span id="teacherGridDisciplineLabel">disciplina com mais necessidade de reforco</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="teacher-panel-card panel-card is-wide">
+                            <div class="card-topline">
+                                <h2>Destaques da semana</h2>
+                                <span>Ultima atualizacao</span>
+                            </div>
+                            <div class="course-list teacher-scroll-list workspace-scroll-list" id="teacherHighlightsList">
+                                <div class="course-item">
+                                    <div>
+                                        <h3>Organizando destaques</h3>
+                                        <p>Os indicadores por disciplina aparecem aqui em instantes.</p>
+                                    </div>
+                                    <span class="progress-pill">Analise</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="teacher-panel-card panel-card is-wide">
+                            <div class="card-topline">
+                                <h2>Atividades com prazo</h2>
+                                <span id="teacherActivitiesSummary">Sem atividades abertas</span>
+                            </div>
+                            <div class="stats-row">
+                                <div class="stat-block">
+                                    <strong id="teacherActivitiesCount">0</strong>
+                                    <span>atividades abertas</span>
+                                </div>
+                                <div class="stat-block">
+                                    <strong id="teacherPendingSubmissionsCount">0</strong>
+                                    <span>envios pendentes</span>
+                                </div>
+                                <div class="stat-block">
+                                    <strong id="teacherAiUsageCount">0</strong>
+                                    <span>usos da IA pelos alunos</span>
+                                </div>
+                            </div>
+                            <a class="inline-action" href="turmas-professor.html">Gerenciar atividades nas turmas</a>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="class-panel" data-tab-panel="teacher-radar">
+                    <div class="teacher-panel-grid panel-grid">
+                        <article class="teacher-panel-card panel-card">
+                            <div class="card-topline">
+                                <h2>Leitura por aluno</h2>
+                                <span>Quem avancou, quem esfriou e quem precisa de reforco</span>
+                            </div>
+                            <div class="workspace-filter-bar">
+                                <input id="teacherRadarSearch" type="search" placeholder="Buscar aluno por nome">
+                                <select id="teacherRadarStatusFilter">
+                                    <option value="">Todos os status</option>
+                                    <option value="destaque">Em destaque</option>
+                                    <option value="em_ritmo">Em ritmo</option>
+                                    <option value="reforco">Pede reforco</option>
+                                    <option value="parado">Parado</option>
+                                    <option value="sem_atividade">Sem atividade</option>
+                                </select>
+                            </div>
+                            <div class="teacher-student-list teacher-scroll-list workspace-scroll-list" id="teacherStudentRadar">
+                                <p class="empty-state">Estamos organizando os indicadores por aluno.</p>
+                            </div>
+                        </article>
+
+                        <article class="teacher-panel-card panel-card">
+                            <div class="card-topline">
+                                <h2>Acompanhamento prioritario</h2>
+                                <span>Foco rapido da semana</span>
+                            </div>
+                            <div class="teacher-status-grid" id="teacherStatusSummary">
+                                <div class="teacher-status-chip">
+                                    <strong>0</strong>
+                                    <span>em destaque</span>
+                                </div>
+                                <div class="teacher-status-chip">
+                                    <strong>0</strong>
+                                    <span>em reforco</span>
+                                </div>
+                                <div class="teacher-status-chip">
+                                    <strong>0</strong>
+                                    <span>parados</span>
+                                </div>
+                            </div>
+                            <ul class="feature-list compact-list teacher-scroll-list workspace-scroll-list" id="teacherSupportList">
+                                <li>Os alunos com mais necessidade de acompanhamento aparecem aqui.</li>
+                            </ul>
+                            <div class="teacher-quick-actions" id="teacherQuickActions">
+                                <a class="inline-action" href="turmas-professor.html">Abrir minhas turmas</a>
+                                <a class="secondary-inline-action" href="perfil.html">Ver meu perfil</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="class-panel" data-tab-panel="teacher-classes">
+                    <article class="card teacher-tab-shell tab-shell">
+                        <div class="card-topline">
+                            <h2>Espaco da turma</h2>
+                            <span>Gestão, ranking, mensagens e desafios em página própria</span>
+                        </div>
+                        <div class="teacher-classes-actions workspace-actions">
+                            <p>Abra a central de turmas para acompanhar ranking, mensagens, desafios e convite da turma sem sobrecarregar o painel principal.</p>
+                            <a class="inline-action" href="turmas-professor.html">Abrir minhas turmas</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="class-panel" data-tab-panel="teacher-content">
+                    <article class="card teacher-tab-shell tab-shell">
+                        <div class="card-topline">
+                            <h2>Publicar conteudo da trilha</h2>
+                            <span>Professor e admin podem incluir video, texto e exercicios no painel</span>
+                        </div>
+                        <div class="teacher-content-mini-forms">
+                            <form class="auth-form admin-form" id="teacherDisciplineForm">
+                                <h3>Nova disciplina</h3>
+                                <label for="teacherDisciplineName">Nome</label>
+                                <input id="teacherDisciplineName" name="nome" type="text" placeholder="Ex: Fisica" required>
+                                <label for="teacherDisciplineDescription">Descricao</label>
+                                <input id="teacherDisciplineDescription" name="descricao" type="text" placeholder="Resumo da disciplina">
+                                <button type="submit" class="auth-submit">Criar disciplina</button>
+                                <p class="form-message" id="teacherDisciplineMessage"></p>
+                            </form>
+
+                            <form class="auth-form admin-form" id="teacherModuleForm">
+                                <h3>Novo modulo</h3>
+                                <label for="teacherModuleDiscipline">Disciplina</label>
+                                <select id="teacherModuleDiscipline" name="id_disciplina" required>
+                                    <option value="">Selecione uma disciplina</option>
+                                </select>
+                                <label for="teacherModuleTitle">Titulo</label>
+                                <input id="teacherModuleTitle" name="titulo" type="text" placeholder="Ex: Cinematica" required>
+                                <label for="teacherModuleDescription">Descricao</label>
+                                <input id="teacherModuleDescription" name="descricao" type="text" placeholder="Resumo do modulo">
+                                <label for="teacherModuleOrder">Ordem</label>
+                                <input id="teacherModuleOrder" name="ordem_modulo" type="number" min="1" value="1" required>
+                                <button type="submit" class="auth-submit">Criar modulo</button>
+                                <p class="form-message" id="teacherModuleMessage"></p>
+                            </form>
+
+                            <form class="auth-form admin-form" id="teacherExerciseForm">
+                                <h3>Novo exercicio</h3>
+                                <label for="teacherExerciseLesson">Aula</label>
+                                <select id="teacherExerciseLesson" name="id_aula" required>
+                                    <option value="">Selecione uma aula</option>
+                                </select>
+                                <label for="teacherExerciseStatement">Enunciado</label>
+                                <textarea id="teacherExerciseStatement" name="enunciado" class="exercise-textarea" placeholder="Digite o enunciado" required></textarea>
+                                <label for="teacherExerciseDifficulty">Dificuldade</label>
+                                <select id="teacherExerciseDifficulty" name="nivel_dificuldade" required>
+                                    <option value="facil">Facil</option>
+                                    <option value="medio">Medio</option>
+                                    <option value="dificil">Dificil</option>
+                                </select>
+                                <label for="teacherExerciseAnswer">Resposta correta</label>
+                                <input id="teacherExerciseAnswer" name="resposta_correta" type="text" placeholder="Ex: 2,3">
+                                <button type="submit" class="auth-submit">Criar exercicio</button>
+                                <p class="form-message" id="teacherExerciseMessage"></p>
+                            </form>
+                        </div>
+                        <div class="teacher-content-grid">
+                            <form class="auth-form admin-form" id="teacherLessonForm">
+                                <h3>Nova aula para trilha</h3>
+                                <label for="teacherLessonModule">Modulo</label>
+                                <select id="teacherLessonModule" name="id_modulo" required>
+                                    <option value="">Selecione um modulo</option>
+                                </select>
+                                <label for="teacherLessonTitle">Titulo</label>
+                                <input id="teacherLessonTitle" name="titulo" type="text" placeholder="Ex: Introducao ao tema" required>
+                                <label for="teacherLessonType">Tipo</label>
+                                <select id="teacherLessonType" name="tipo_conteudo" required>
+                                    <option value="video">Video</option>
+                                    <option value="texto">Texto</option>
+                                    <option value="pdf">PDF</option>
+                                    <option value="quiz">Quiz</option>
+                                </select>
+                                <label for="teacherLessonUrl">URL do conteudo (YouTube, Vimeo ou /assets/videos/aula.mp4)</label>
+                                <input id="teacherLessonUrl" name="conteudo_url" type="text" placeholder="https://...">
+                                <label for="teacherLessonText">Texto da aula (use para tipo Texto)</label>
+                                <textarea id="teacherLessonText" name="conteudo_texto" class="exercise-textarea" placeholder="Escreva resumo, formulas, explicacoes e passo a passo da aula."></textarea>
+                                <label for="teacherLessonVideoFile">Upload de video (opcional)</label>
+                                <input
+                                    id="teacherLessonVideoFile"
+                                    name="video_file"
+                                    type="file"
+                                    accept="video/mp4,video/webm,video/ogg,video/quicktime,video/x-msvideo,video/x-matroska,.mp4,.webm,.ogg,.mov,.m4v,.avi,.mkv"
+                                >
+                                <p class="discipline-focus-note">Se voce selecionar um arquivo, o sistema usa esse video no lugar da URL. Para aula em texto, preencha o campo \"Texto da aula\".</p>
+                                <label for="teacherLessonOrder">Ordem na trilha</label>
+                                <input id="teacherLessonOrder" name="ordem_aula" type="number" min="1" value="1" required>
+                                <button type="submit" class="auth-submit">Publicar aula</button>
+                                <p class="form-message" id="teacherLessonMessage"></p>
+                            </form>
+                            <div class="teacher-content-list-shell">
+                                <div class="card-topline">
+                                    <h3>Aulas publicadas</h3>
+                                    <span>Edite ou remova quando necessario</span>
+                                </div>
+                                <div class="attempt-list teacher-scroll-list workspace-scroll-list" id="teacherLessonList">
+                                    <p class="empty-state">Carregando aulas publicadas...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </article>
+        </section>
+    </main>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

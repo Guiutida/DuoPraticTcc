@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar senha | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="auth-page">
+    <main class="auth-center">
+        <section class="auth-box">
+            <div class="auth-brand">
+                <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+                <div>
+                    <div class="logo-text">Duo<span>Pratic</span></div>
+                    <div class="slogan">Recuperação em modo local</div>
+                </div>
+            </div>
+
+            <h1>Recuperar senha</h1>
+            <p class="auth-subtitle">No modo atual do projeto, a plataforma gera um token local para você redefinir a senha sem depender de email.</p>
+
+            <form id="forgotPasswordForm" class="auth-form">
+                <label for="forgotPasswordEmail">Email</label>
+                <input id="forgotPasswordEmail" name="email" type="email" placeholder="seuemail@exemplo.com" required>
+                <button type="submit" class="auth-submit">Gerar token</button>
+            </form>
+
+            <p class="form-message" id="forgotPasswordMessage"></p>
+            <p class="auth-helper">Depois de gerar o token, use a tela de redefinição.</p>
+            <a class="back-home is-hidden" id="forgotPasswordResetLink" href="redefinir-senha.html">Já tenho o token, redefinir senha</a>
+        </section>
+    </main>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

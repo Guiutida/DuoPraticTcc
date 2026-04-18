@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil da comunidade | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="dashboard-body">
+    <header class="dashboard-header">
+        <div class="brand">
+            <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+            <div>
+                <p class="brand-name">DuoPratic</p>
+                <p class="brand-subtitle">Perfil da comunidade</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="../index.html">Inicio</a>
+            <a href="turmas-aluno.html" id="publicProfileClassesLink">Turmas</a>
+            <a href="perfil.html">Meu perfil</a>
+            <button id="logoutButton" class="logout-button" type="button">Sair</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-main" id="publicProfilePage">
+        <section class="public-profile-layout">
+            <article class="card profile-sidebar">
+                <div class="profile-avatar-preview" id="publicProfileAvatar">D</div>
+                <h1 id="publicProfileName">Carregando perfil</h1>
+                <p class="profile-role" id="publicProfileRole">Perfil em preparacao</p>
+                <p class="profile-email" id="publicProfileEmail">Carregando e-mail</p>
+                <div class="profile-meta">
+                    <div>
+                        <strong>Conta criada</strong>
+                        <span id="publicProfileCreatedAt">Agora</span>
+                    </div>
+                    <div>
+                        <strong>Turmas</strong>
+                        <span id="publicProfileClassesCount">0</span>
+                    </div>
+                </div>
+                <div class="public-profile-badges" id="publicProfileBadges"></div>
+            </article>
+
+            <div class="public-profile-main">
+                <article class="card">
+                    <div class="card-topline">
+                        <h2>Resumo do perfil</h2>
+                        <span>Desempenho, ritmo e comunidade</span>
+                    </div>
+                    <p class="public-profile-bio" id="publicProfileBio">Os detalhes deste perfil aparecem em instantes.</p>
+                    <div class="public-profile-stats">
+                        <div class="stat-block">
+                            <strong id="publicProfilePoints">0</strong>
+                            <span>pontos totais</span>
+                        </div>
+                        <div class="stat-block">
+                            <strong id="publicProfileLevel">Nivel 1</strong>
+                            <span>nivel atual</span>
+                        </div>
+                        <div class="stat-block">
+                            <strong id="publicProfileSequence">0 dias</strong>
+                            <span>sequência</span>
+                        </div>
+                        <div class="stat-block">
+                            <strong id="publicProfileAccuracy">0%</strong>
+                            <span>média de acertos</span>
+                        </div>
+                        <div class="stat-block">
+                            <strong id="publicProfileAttempts">0</strong>
+                            <span>tentativas</span>
+                        </div>
+                        <div class="stat-block">
+                            <strong id="publicProfileHits">0</strong>
+                            <span>acertos</span>
+                        </div>
+                    </div>
+                    <p class="form-message" id="publicProfileMessage"></p>
+                </article>
+
+                <article class="card">
+                    <div class="card-topline">
+                        <h2>Destaque na comunidade</h2>
+                        <span>Melhor colocacao nas turmas</span>
+                    </div>
+                    <div class="public-highlight-card" id="publicProfileCommunityHighlight">
+                        <strong>Sem destaque por enquanto</strong>
+                        <p>Quando este perfil entrar no top 3 de alguma turma, o destaque aparece aqui.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-topline">
+                        <h2>Desempenho por disciplina</h2>
+                        <span>Percentual de acertos</span>
+                    </div>
+                    <div class="course-list" id="publicProfileDisciplineList">
+                        <p class="empty-state">Organizando o desempenho por disciplina.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-topline">
+                        <h2>Turmas vinculadas</h2>
+                        <span>Participacao na comunidade</span>
+                    </div>
+                    <div class="attempt-list" id="publicProfileClassesList">
+                        <p class="empty-state">Buscando as turmas vinculadas.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-topline">
+                        <h2>Atividade recente</h2>
+                        <span>Movimentos recentes na plataforma</span>
+                    </div>
+                    <div class="attempt-list" id="publicProfileActivityList">
+                        <p class="empty-state">Montando a atividade recente.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

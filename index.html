@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DuoPratic - Plataforma educacional com IA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20260416">
+</head>
+<body class="home-visitor">
+    <div class="container">
+        <header class="main-header">
+            <div class="logo-container">
+                <img class="logo-image" src="assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+                <div>
+                    <div class="logo-text">Duo<span>Pratic</span></div>
+                    <div class="slogan">Educação interativa em novo ritmo</div>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <a id="homeNavStart" href="#inicio">Início</a>
+                <a id="homeNavDisciplines" href="#disciplinas">Disciplinas</a>
+                <a id="homeNavChallenges" href="#desafio">Desafios</a>
+                <a id="homePanelLink" href="pages/login.html">Painel</a>
+                <a class="is-hidden" id="homeProfileNavLink" href="pages/turmas-aluno.html">Turmas</a>
+            </nav>
+
+            <div class="header-actions" id="guestActions">
+                <a class="header-link" href="pages/login.html">Entrar</a>
+                <a class="header-cta" href="pages/cadastro.html">Cadastrar</a>
+            </div>
+
+            <a class="home-profile-link is-hidden" id="loggedUserShortcut" href="pages/perfil.html">
+                <div class="home-profile-avatar" id="homeProfileAvatar">A</div>
+                <div class="home-profile-text">
+                    <strong id="homeProfileName">Sua conta</strong>
+                    <span id="homeProfileRole">Abrir perfil</span>
+                </div>
+            </a>
+        </header>
+
+        <main id="inicio">
+            <section class="visitor-stage guest-only">
+                <div class="visitor-stage-copy">
+                    <span class="eyebrow">Plataforma de estudos com IA</span>
+                    <h1>Uma plataforma que organiza o estudo, apoia com IA e transforma progresso em motivação.</h1>
+                    <p>O DuoPratic conecta trilhas, prática guiada, desafios e turmas em uma experiência mais clara para alunos, professores e escolas.</p>
+                    <div class="visitor-stage-actions">
+                        <a class="header-cta visitor-stage-primary" href="pages/cadastro.html">Criar minha conta</a>
+                        <a class="visitor-stage-secondary" href="pages/login.html">Já tenho conta</a>
+                    </div>
+                    <div class="visitor-stage-proof">
+                        <span>&#129302; IA contextual para estudar</span>
+                        <span>&#127942; Ranking, pontos e desafios</span>
+                        <span>&#128218; Trilhas por disciplina</span>
+                        <span>&#128101; Perfis: aluno, professor e administrador</span>
+                    </div>
+                </div>
+                <div class="visitor-stage-frame">
+                    <article class="visitor-frame-highlight">
+                        <span class="visitor-frame-label">Experiência conectada</span>
+                        <strong>Aprenda, pratique, receba ajuda e acompanhe sua evolução sem trocar de ambiente.</strong>
+                        <p>O aluno entra na trilha, resolve exercícios, pede ajuda para a IA e continua vendo seu progresso em um fluxo único.</p>
+                    </article>
+                    <div class="visitor-frame-grid">
+                        <article class="visitor-frame-card">
+                            <strong>&#128161; IA que orienta</strong>
+                            <p>Dicas, estratégia e explicação guiada no momento certo.</p>
+                        </article>
+                        <article class="visitor-frame-card">
+                            <strong>&#128101; Comunidade de turma</strong>
+                            <p>Canal de mensagens, ranking, colegas e desafios em um espaço próprio.</p>
+                        </article>
+                        <article class="visitor-frame-card">
+                            <strong>&#128200; Leitura para o professor</strong>
+                            <p>Mais clareza para acompanhar quem avançou e quem precisa de reforço.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="welcome-section auth-only">
+                <div class="welcome-text">
+                    <h1 id="homeWelcomeTitle">Olá! &#10024;</h1>
+                    <p id="homeWelcomeDescription">Pronto para aprender algo novo hoje com o apoio da inteligência artificial?</p>
+                </div>
+                <div class="progress-badge">
+                    <span id="homeSequence">&#128293; 0 dias seguidos</span>
+                    <span id="homeLevel">&#11088; Nível 1</span>
+                </div>
+            </section>
+
+            <section class="admin-home-shell auth-only is-hidden" id="homeAdminWorkspace">
+                <div class="admin-home-head">
+                    <p class="eyebrow">Painel central</p>
+                    <h2>Painel do administrador</h2>
+                    <p id="homeAdminStatus">Resumo rápido com dados do sistema.</p>
+                </div>
+                <div class="admin-home-grid">
+                    <article class="admin-home-card">
+                        <span>Usuários cadastrados</span>
+                        <strong id="homeAdminUsers">0</strong>
+                        <p>Total de contas criadas na plataforma.</p>
+                    </article>
+                    <article class="admin-home-card">
+                        <span>Disciplinas ativas</span>
+                        <strong id="homeAdminDisciplines">0</strong>
+                        <p>Disciplinas com conteúdo publicado.</p>
+                    </article>
+                    <article class="admin-home-card">
+                        <span>Tentativas registradas</span>
+                        <strong id="homeAdminAttempts">0</strong>
+                        <p>Total de tentativas feitas pelos alunos.</p>
+                    </article>
+                </div>
+                <div class="admin-home-actions">
+                    <a class="inline-action" id="homeAdminPanelLink" href="pages/administrador.html">Abrir painel administrativo</a>
+                    <a class="secondary-inline-action" id="homeAdminStudentLink" href="pages/aluno.html">Ver painel do aluno</a>
+                </div>
+            </section>
+
+            <section class="home-stats auth-only" id="loggedHomeStats" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;">
+                <article class="home-stat-card">
+                    <strong id="homePoints">0</strong>
+                    <span>&#127942; Pontos acumulados</span>
+                </article>
+                <article class="home-stat-card">
+                    <strong id="homeStudyTime">0min</strong>
+                    <span>&#9201;&#65039; Tempo estudado</span>
+                </article>
+                <article class="home-stat-card">
+                    <strong id="homeExercisesDone">0</strong>
+                    <span>&#9989; Exercícios feitos</span>
+                </article>
+            </section>
+
+            <section class="search-section auth-only">
+                <h2 id="homeSearchTitle">Pergunte ao seu assistente de estudo</h2>
+                <p id="homeSearchDescription">Use a IA para tirar dúvidas, pedir explicações e acelerar o aprendizado das disciplinas.</p>
+                <div class="search-bar">
+                    <input id="homeSearchInput" type="text" placeholder="Ex: Como resolver equações de segundo grau?">
+                    <button id="homeSearchButton" type="button">Buscar</button>
+                    <button id="homeVoiceButton" type="button" class="mic-btn">Falar</button>
+                </div>
+                <div class="examples" id="homeSearchExamples">
+                    <span>&#128208; Equações do 2º grau</span>
+                    <span>&#128220; História</span>
+                    <span>&#127793; Ciências</span>
+                </div>
+                <p class="interaction-note">Estamos aqui para ajudar. Faça sua pergunta e receba orientação em tempo real.</p>
+                <div class="assistant-response home-ai-response is-hidden" id="homeAiResponse"></div>
+            </section>
+
+            <section id="disciplinas" class="home-section-shell">
+                <div class="guest-only">
+                    <div class="section-title">
+                        <h2>Veja como o estudo fica organizado</h2>
+                        <a href="pages/cadastro.html" class="view-all">Começar agora &rarr;</a>
+                    </div>
+
+                    <div class="visitor-benefits-row">
+                        <article class="visitor-benefit-card">
+                            <strong>&#129504; Trilha que guia o aluno</strong>
+                            <p>Conteúdos divididos por disciplina, módulo e prática.</p>
+                        </article>
+                        <article class="visitor-benefit-card">
+                            <strong>&#128161; Apoio quando surgir a dúvida</strong>
+                            <p>A IA entra no fluxo sem tirar a autonomia do aluno.</p>
+                        </article>
+                        <article class="visitor-benefit-card">
+                            <strong>&#127919; Motivação para continuar</strong>
+                            <p>Pontos, desafios e ranking deixam a rotina mais viva.</p>
+                        </article>
+                    </div>
+
+                    <div class="disciplinas-grid visitor-discipline-grid">
+                        <div class="disciplina-card visitor-discipline-card">
+                            <div class="disciplina-icon">MA</div>
+                            <h3>Matemática</h3>
+                            <p>Álgebra, geometria, funções e prática guiada para ganhar confiança passo a passo.</p>
+                        </div>
+
+                        <div class="disciplina-card visitor-discipline-card">
+                            <div class="disciplina-icon">PO</div>
+                            <h3>Português</h3>
+                            <p>Leitura, interpretação, escrita e revisões práticas para evoluir com ritmo constante.</p>
+                        </div>
+
+                        <div class="disciplina-card visitor-discipline-card">
+                            <div class="disciplina-icon">HI</div>
+                            <h3>História</h3>
+                            <p>Linha do tempo, contexto histórico e revisões em blocos mais leves de acompanhar.</p>
+                        </div>
+
+                        <div class="disciplina-card visitor-discipline-card">
+                            <div class="disciplina-icon">CI</div>
+                            <h3>Ciências</h3>
+                            <p>Biologia, física e química com desafios, apoio visual e acompanhamento de progresso.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="auth-only">
+                    <div class="section-title">
+                        <h2 id="homeDisciplinesTitle">Minhas Disciplinas</h2>
+                        <a href="pages/login.html" class="view-all" id="homeDisciplinesLink">Explorar trilhas &rarr;</a>
+                    </div>
+
+                    <div class="disciplinas-grid" id="disciplinasGrid">
+                        <div class="disciplina-card">
+                            <div class="disciplina-icon">MA</div>
+                            <h3>Matemática</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 35%"></div></div>
+                            <div class="progress-text">0/4 exercícios concluídos</div>
+                        </div>
+
+                        <div class="disciplina-card">
+                            <div class="disciplina-icon">PO</div>
+                            <h3>Português</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 60%"></div></div>
+                            <div class="progress-text">0/4 exercícios concluídos</div>
+                        </div>
+
+                        <div class="disciplina-card">
+                            <div class="disciplina-icon">HI</div>
+                            <h3>História</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 20%"></div></div>
+                            <div class="progress-text">0/4 exercícios concluídos</div>
+                        </div>
+
+                        <div class="disciplina-card">
+                            <div class="disciplina-icon">CI</div>
+                            <h3>Ciências</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 45%"></div></div>
+                            <div class="progress-text">0/4 exercícios concluídos</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="desafio" class="home-section-shell">
+                <div class="visitor-cta-band guest-only">
+                    <div class="visitor-cta-copy">
+                        <span class="eyebrow">Pronto para ver funcionando?</span>
+                        <h2>Entre agora e comece a estudar com trilhas, IA e desafios no mesmo lugar.</h2>
+                        <p>O DuoPratic foi pensado para tirar peso da rotina e transformar estudo em acompanhamento real.</p>
+                    </div>
+                    <div class="visitor-cta-actions">
+                        <a class="header-cta visitor-stage-primary" href="pages/cadastro.html">Criar minha conta</a>
+                        <a class="visitor-stage-secondary is-light" href="pages/login.html">Entrar</a>
+                    </div>
+                </div>
+
+                <div class="desafio-card auth-only">
+                    <div class="desafio-content">
+                        <h3 id="homeChallengeTitle">&#127919; Desafio recomendado</h3>
+                        <p id="homeChallengeDescription">Pratique agora em Ciências: Qual estrutura celular é responsável por controlar a entrada e saída de substâncias? Resposta esperada: membrana plasmática.</p>
+                    </div>
+                    <div class="desafio-side">
+                        <div class="challenge-rewards">
+                            <span>&#127942; +10 pontos</span>
+                            <span>&#9889; Bônus diário</span>
+                        </div>
+                        <a class="desafio-btn" id="homeChallengeLink" href="pages/login.html">Responder agora</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-title section-title-spacing auth-only">
+                <h2 id="homeFeaturesTitle">O que acelera seu estudo</h2>
+            </section>
+
+            <section class="features-grid auth-only" id="homeFeaturesGrid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;">
+                <article class="feature-card">
+                    <h3>&#129302; Assistente com IA</h3>
+                    <p>Ajuda imediata para entender conceitos, revisar conteúdo e orientar os próximos passos.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>&#128218; Trilhas personalizadas</h3>
+                    <p>Disciplinas organizadas por nível, com exercícios e progresso visível em cada etapa.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>&#127942; Ritmo e ranking</h3>
+                    <p>Acompanhe pontos, sequência de estudos e sua evolução dentro da turma.</p>
+                </article>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <p>DuoPratic - Educação em novo ritmo &copy; 2026</p>
+        </footer>
+    </div>
+
+    <a class="floating-assistant" id="homeAssistantLink" href="pages/login.html" aria-label="Abrir assistente do DuoPratic">
+        <img src="assets/images/duopratic-logo.jpeg?v=20260410" alt="Assistente DuoPratic">
+    </a>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

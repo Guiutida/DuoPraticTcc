@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu perfil | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20260417b">
+</head>
+<body class="dashboard-body">
+    <header class="dashboard-header">
+        <div class="brand">
+            <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+            <div>
+                <p class="brand-name">DuoPratic</p>
+                <p class="brand-subtitle" id="dashboardProfile">Minha conta</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="../index.html">Inicio</a>
+            <a href="aluno.html" id="profilePanelLink">Painel</a>
+            <button id="logoutButton" class="logout-button" type="button">Sair</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="profile-layout">
+            <article class="card profile-sidebar">
+                <div class="profile-avatar-preview" id="profileAvatarPreview">D</div>
+                <h1 id="profileCardName">Carregando conta</h1>
+                <p class="profile-role" id="profileCardRole">Perfil em preparacao</p>
+                <p class="profile-email" id="profileCardEmail">Carregando e-mail</p>
+                <div class="profile-meta">
+                    <div>
+                        <strong>Conta criada</strong>
+                        <span id="profileCreatedAt">Agora</span>
+                    </div>
+                    <div>
+                        <strong>Acesso rapido</strong>
+                        <span id="profileAccessLabel">Painel principal</span>
+                    </div>
+                </div>
+            </article>
+
+            <div class="profile-main">
+                <article class="card profile-form-card profile-editor-card">
+                    <div class="card-topline">
+                        <h2>Editar perfil</h2>
+                        <span>Ajuste sua presenca na plataforma</span>
+                    </div>
+                    <button class="profile-settings-toggle" id="profileSettingsToggle" type="button" aria-label="Abrir configuracoes da conta" title="Configuracoes">
+                        <span aria-hidden="true">&#9881;</span>
+                    </button>
+
+                    <form class="auth-form" id="profileForm">
+                        <label for="profileName">Nome completo</label>
+                        <input id="profileName" name="nome" type="text" required>
+
+                        <label for="profileBio">Bio</label>
+                        <textarea id="profileBio" name="bio" class="exercise-textarea profile-bio" placeholder="Conte um pouco sobre voce, sua area de interesse ou seu objetivo na plataforma."></textarea>
+
+                        <label for="profilePhotoInput">Foto de perfil</label>
+                        <input id="profilePhotoInput" type="file" accept="image/*">
+                        <div class="profile-upload-actions">
+                            <button class="logout-button" id="removeProfilePhoto" type="button">Remover foto</button>
+                        </div>
+
+                        <button type="submit" class="auth-submit">Salvar perfil</button>
+                        <p class="form-message" id="profileMessage"></p>
+                    </form>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <aside class="profile-settings-panel" id="profileSettingsPanel" aria-hidden="true">
+        <div class="profile-settings-header">
+            <h2>Configuracoes da conta</h2>
+            <button class="logout-button" id="profileSettingsClose" type="button">Fechar</button>
+        </div>
+        <div class="profile-settings-body">
+            <section class="profile-settings-card">
+                <h3>Email de acesso</h3>
+                <p class="profile-settings-note">Altere o email aqui e depois clique em "Salvar perfil".</p>
+                <label for="profileEmail">Email</label>
+                <input id="profileEmail" name="email" type="email" form="profileForm" autocomplete="email" required>
+            </section>
+
+            <section class="profile-settings-card">
+                <h3>Senha</h3>
+                <p class="profile-settings-note">Troque sua senha com seguranca.</p>
+                <form class="auth-form profile-settings-form" id="passwordForm">
+                    <label for="currentPassword">Senha atual</label>
+                    <input id="currentPassword" name="senhaAtual" type="password" placeholder="Digite sua senha atual" autocomplete="current-password" required>
+
+                    <label for="newPassword">Nova senha</label>
+                    <input id="newPassword" name="novaSenha" type="password" placeholder="Minimo de 8 caracteres" autocomplete="new-password" required>
+
+                    <label for="confirmNewPassword">Confirmar nova senha</label>
+                    <input id="confirmNewPassword" name="confirmarNovaSenha" type="password" placeholder="Repita a nova senha" autocomplete="new-password" required>
+
+                    <button type="submit" class="auth-submit">Atualizar senha</button>
+                    <p class="form-message" id="passwordMessage"></p>
+                </form>
+            </section>
+        </div>
+    </aside>
+    <button class="profile-settings-overlay is-hidden" id="profileSettingsOverlay" type="button" aria-label="Fechar configuracoes"></button>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

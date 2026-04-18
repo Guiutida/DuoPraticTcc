@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="auth-page">
+    <main class="auth-center">
+        <section class="auth-box">
+            <div class="auth-brand">
+                <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+                <div>
+                    <div class="logo-text">Duo<span>Pratic</span></div>
+                    <div class="slogan">Educação interativa em novo ritmo</div>
+                </div>
+            </div>
+
+            <h1>Comece no DuoPratic</h1>
+            <p class="auth-subtitle">Crie sua conta e entre em uma plataforma feita para estudo, acompanhamento e prática guiada.</p>
+
+            <form id="registerForm" class="auth-form">
+                <label for="registerName">Nome completo</label>
+                <input id="registerName" name="nome" type="text" placeholder="Nome completo" required>
+
+                <label for="registerEmail">Email</label>
+                <input id="registerEmail" name="email" type="email" placeholder="seuemail@exemplo.com" required>
+
+                <label for="registerProfile">Perfil</label>
+                <select id="registerProfile" name="perfil" required>
+                    <option value="">Selecione um perfil</option>
+                    <option value="aluno">Aluno</option>
+                    <option value="professor">Professor</option>
+                    <option value="administrador">Administrador</option>
+                </select>
+
+                <label for="registerPassword">Senha</label>
+                <input id="registerPassword" name="senha" type="password" placeholder="Crie uma senha" required>
+                <p class="auth-helper">Use pelo menos 8 caracteres, com letra maiúscula, minúscula e número.</p>
+
+                <button type="submit" class="auth-submit">Cadastrar</button>
+            </form>
+
+            <p class="form-message" id="registerMessage"></p>
+            <p class="auth-helper" id="authApiStatus"></p>
+            <p class="auth-switch">Já possui conta? <a href="login.html">Entrar agora</a></p>
+            <a class="back-home" href="../index.html">Voltar ao início</a>
+        </section>
+    </main>
+
+    <script>
+        (function () {
+            const status = document.getElementById("authApiStatus");
+            if (status) {
+                status.textContent = "JS carregado. Aguardando resposta do servidor...";
+            }
+        })();
+    </script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

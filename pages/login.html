@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="auth-page">
+    <main class="auth-center">
+        <section class="auth-box">
+            <div class="auth-brand">
+                <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+                <div>
+                    <div class="logo-text">Duo<span>Pratic</span></div>
+                    <div class="slogan">Educação interativa em novo ritmo</div>
+                </div>
+            </div>
+
+            <h1>Bem-vindo de volta</h1>
+            <p class="auth-subtitle">Entre na sua conta para retomar estudos, turmas e progresso em poucos segundos.</p>
+
+            <form id="loginForm" class="auth-form">
+                <label for="loginEmail">Email</label>
+                <input id="loginEmail" name="email" type="email" placeholder="seuemail@exemplo.com" required>
+
+                <label for="loginPassword">Senha</label>
+                <input id="loginPassword" name="senha" type="password" placeholder="Digite sua senha" required>
+
+                <button type="submit" class="auth-submit">Entrar</button>
+            </form>
+
+            <p class="form-message" id="loginMessage"></p>
+            <p class="auth-helper" id="authApiStatus"></p>
+            <p class="auth-switch"><a href="recuperar-senha.html">Esqueci minha senha</a></p>
+            <p class="auth-switch">Ainda não tem conta? <a href="cadastro.html">Criar minha conta</a></p>
+            <a class="back-home" href="../index.html">Voltar ao início</a>
+        </section>
+    </main>
+
+    <script>
+        (function () {
+            const status = document.getElementById("authApiStatus");
+            if (status) {
+                status.textContent = "JS carregado. Aguardando resposta do servidor...";
+            }
+        })();
+    </script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+

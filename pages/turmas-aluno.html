@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas turmas | DuoPratic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="dashboard-body" data-page-role="aluno">
+    <header class="dashboard-header">
+        <div class="brand">
+            <img class="logo-image" src="../assets/images/Design sem nome.png?v=20260410" alt="Logo DuoPratic">
+            <div>
+                <p class="brand-name">DuoPratic</p>
+                <p class="brand-subtitle" id="dashboardProfile">Comunidade do aluno</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="../index.html">Inicio</a>
+            <a href="aluno.html">Painel</a>
+            <a href="perfil.html" id="dashboardProfileLink">Perfil</a>
+            <button id="logoutButton" class="logout-button" type="button">Sair</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="class-layout">
+            <div class="class-sidebar">
+                <article class="card">
+                    <div class="card-topline">
+                        <h2>Entrar em turma</h2>
+                        <span>Use o codigo enviado pelo professor</span>
+                    </div>
+                    <form class="auth-form" id="studentJoinClassForm">
+                        <label for="studentClassCode">Codigo da turma</label>
+                        <input id="studentClassCode" name="codigo" type="text" maxlength="12" placeholder="Ex: OIHSOT" required>
+                        <button class="auth-submit" type="submit">Entrar na turma</button>
+                    </form>
+                    <p class="form-message" id="studentJoinClassMessage"></p>
+                </article>
+
+                <article class="card">
+                    <div class="card-topline">
+                        <h2>Minhas turmas</h2>
+                        <span>Escolha uma turma para acompanhar</span>
+                    </div>
+                    <input id="studentClassSearch" type="search" class="class-search-input" placeholder="Buscar turma, codigo ou professor">
+                    <select id="studentClassSelect">
+                        <option value="">Selecione uma turma</option>
+                    </select>
+                    <div class="attempt-list" id="studentClassList">
+                        <p class="empty-state">Carregando suas turmas...</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="class-content">
+                <article class="card">
+                    <div class="class-section-header">
+                        <div class="class-context-copy">
+                            <p class="eyebrow" id="studentClassContextEyebrow">Minha turma</p>
+                            <h2 id="studentClassContextTitle">Selecione uma turma para acompanhar</h2>
+                            <p class="class-context-description" id="studentClassContextDescription">Veja ranking, colegas, desafio e canal de mensagens em um espaço mais organizado.</p>
+                        </div>
+                        <div class="class-header-actions">
+                            <button class="class-code-button" id="studentClassCodeButton" type="button">Ver codigo da turma</button>
+                            <div class="class-tabs" data-tabs="studentClassTabs">
+                                <button class="class-tab is-active" type="button" data-tab-target="student-ranking">Rankings</button>
+                                <button class="class-tab" type="button" data-tab-target="student-classmates">Colegas</button>
+                                <button class="class-tab" type="button" data-tab-target="student-activities">Atividades</button>
+                                <button class="class-tab" type="button" data-tab-target="student-challenge">Desafio</button>
+                                <button class="class-tab" type="button" data-tab-target="student-announcements">Mensagens</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="class-overview-strip" id="studentClassOverview">
+                        <div class="class-overview-card">
+                            <span>Turma</span>
+                            <strong>Selecione uma turma</strong>
+                        </div>
+                        <div class="class-overview-card">
+                            <span>Professor</span>
+                            <strong>--</strong>
+                        </div>
+                        <div class="class-overview-card">
+                            <span>Desafio</span>
+                            <strong>--</strong>
+                        </div>
+                        <div class="class-overview-card">
+                            <span>Minha posicao</span>
+                            <strong>--</strong>
+                        </div>
+                    </div>
+
+                    <div class="class-panel is-active" data-tab-panel="student-ranking">
+                        <div class="class-stack">
+                            <section class="compact-section">
+                                <div class="card-topline">
+                                    <h3>Ranking semanal</h3>
+                                    <span id="studentWeeklyRankingCount">Quem mais evoluiu nos ultimos dias</span>
+                                </div>
+                                <div class="community-grid" id="studentWeeklyRankingList">
+                                    <p class="empty-state">Selecione uma turma para ver o ranking semanal.</p>
+                                </div>
+                            </section>
+
+                            <section class="compact-section">
+                                <div class="card-topline">
+                                    <h3>Ranking geral</h3>
+                                    <span id="studentOverallRankingCount">Desempenho acumulado da turma</span>
+                                </div>
+                                <div class="community-grid" id="studentOverallRankingList">
+                                    <p class="empty-state">Selecione uma turma para ver o ranking geral.</p>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+
+                    <div class="class-panel" data-tab-panel="student-classmates">
+                        <section class="compact-section">
+                            <div class="card-topline">
+                                <h3>Colegas da turma</h3>
+                                <span id="studentClassmatesCount">Veja quem estuda com você</span>
+                            </div>
+                            <input id="studentClassmatesSearch" type="search" class="class-search-input classmates-search-input" placeholder="Buscar colega por nome">
+                            <div class="community-grid" id="studentClassmatesList">
+                                <p class="empty-state">Selecione uma turma para ver os colegas.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="class-panel" data-tab-panel="student-activities">
+                        <section class="compact-section">
+                            <div class="card-topline">
+                                <h3>Atividades da turma</h3>
+                                <span id="studentActivitiesTabSummary">Selecione uma turma para ver prazos e entregas</span>
+                            </div>
+                            <div class="attempt-list" id="studentActivitiesList">
+                                <p class="empty-state">Selecione uma turma para ver atividades, provas e trabalhos.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="class-panel" data-tab-panel="student-challenge">
+                        <section class="compact-section">
+                            <div class="card-topline">
+                                <h3>Desafio da turma</h3>
+                                <span>Pontos extras liberados pelo professor</span>
+                            </div>
+                            <div id="studentChallengeCard">
+                                <p class="empty-state">Selecione uma turma para ver o desafio.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="class-panel" data-tab-panel="student-announcements">
+                        <section class="compact-section">
+                            <div class="card-topline">
+                            <h3>Canal de mensagens</h3>
+                            <span>Mensagens e comentários</span>
+                            </div>
+                            <div class="attempt-list" id="studentAnnouncementList">
+                                <p class="empty-state">Selecione uma turma para ver as mensagens.</p>
+                            </div>
+                        </section>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
